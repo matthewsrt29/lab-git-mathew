@@ -46,7 +46,48 @@ document.addEventListener('DOMContentLoaded', function() {
             alert('Más información sobre: ' + programName + '\n\nPróximamente detalles completos del programa.');
         });
     });
+    
+    // Sistema de filtros para cursos
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const courseCards = document.querySelectorAll('.course-card');
+    
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            // Remover clase active de todos los botones
+            filterBtns.forEach(b => b.classList.remove('active'));
+            // Agregar clase active al botón seleccionado
+            this.classList.add('active');
+            
+            const filterValue = this.getAttribute('data-filter');
+            
+            // Filtrar tarjetas de cursos
+            courseCards.forEach(card => {
+                if (filterValue === 'all') {
+                    card.classList.remove('hidden');
+                    card.style.animation = 'fadeIn 0.3s ease-in';
+                } else {
+                    const cardCategory = card.getAttribute('data-category');
+                    if (cardCategory === filterValue) {
+                        card.classList.remove('hidden');
+                        card.style.animation = 'fadeIn 0.3s ease-in';
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    });
+    
+    // Interactividad a botones "Inscribirse"
+    const enrollBtns = document.querySelectorAll('.enroll-btn');
+    enrollBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const courseName = this.closest('.course-card').querySelector('h3').textContent;
+            alert('¡Excelente elección! Te has inscrito en:\n\n' + courseName + '\n\nProximamente recibirás un correo de confirmación.');
+        });
+    });
 });
+
 
 // Función para validar email
 function isValidEmail(email) {
@@ -102,6 +143,15 @@ style.textContent = `
         to {
             transform: translateY(-20px);
             opacity: 0;
+        }
+    }
+    
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
         }
     }
 `;

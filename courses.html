@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - Universidad Nacional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Universidad Nacional</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Acerca de</a></li>
+                    <li><a href="programs.html">Programas</a></li>
+                    <li><a href="courses.html" class="active">Cursos</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-content">
+        <div class="container">
+            <h2>Catálogo de Cursos</h2>
+            
+            <div class="filters-section">
+                <h3>Filtrar por:</h3>
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="all">Todos los Cursos</button>
+                    <button class="filter-btn" data-filter="tecnologia">Tecnología</button>
+                    <button class="filter-btn" data-filter="negocios">Negocios</button>
+                    <button class="filter-btn" data-filter="salud">Salud</button>
+                    <button class="filter-btn" data-filter="derecho">Derecho</button>
+                </div>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Cursos de Tecnología -->
+                <div class="course-card" data-category="tecnologia">
+                    <div class="course-header">
+                        <span class="category-badge">Tecnología</span>
+                        <span class="level-badge">Intermedio</span>
+                    </div>
+                    <h3>Desarrollo Web Avanzado</h3>
+                    <p class="professor">Profesor: Dr. Carlos García</p>
+                    <p class="description">Aprende JavaScript moderno, React y construcción de aplicaciones web escalables.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 12 semanas</span>
+                        <span class="students">👥 45 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Lunes y Miércoles 14:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="tecnologia">
+                    <div class="course-header">
+                        <span class="category-badge">Tecnología</span>
+                        <span class="level-badge">Avanzado</span>
+                    </div>
+                    <h3>Inteligencia Artificial y Machine Learning</h3>
+                    <p class="professor">Profesor: Dra. María López</p>
+                    <p class="description">Fundamentos de IA, algoritmos de aprendizaje automático y redes neuronales.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 14 semanas</span>
+                        <span class="students">👥 30 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Martes y Jueves 16:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="tecnologia">
+                    <div class="course-header">
+                        <span class="category-badge">Tecnología</span>
+                        <span class="level-badge">Básico</span>
+                    </div>
+                    <h3>Seguridad Informática Básica</h3>
+                    <p class="professor">Profesor: Ing. Juan Martínez</p>
+                    <p class="description">Introducción a ciberseguridad, protección de datos y buenas prácticas digitales.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 10 semanas</span>
+                        <span class="students">👥 60 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">3 créditos</span>
+                        <span class="schedule">Lunes y Viernes 10:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <!-- Cursos de Negocios -->
+                <div class="course-card" data-category="negocios">
+                    <div class="course-header">
+                        <span class="category-badge">Negocios</span>
+                        <span class="level-badge">Intermedio</span>
+                    </div>
+                    <h3>Gestión de Proyectos Empresariales</h3>
+                    <p class="professor">Profesor: Lic. Roberto Sánchez</p>
+                    <p class="description">Metodologías ágiles, Scrum y herramientas de gestión de proyectos modernos.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 12 semanas</span>
+                        <span class="students">👥 50 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Miércoles y Viernes 15:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="negocios">
+                    <div class="course-header">
+                        <span class="category-badge">Negocios</span>
+                        <span class="level-badge">Básico</span>
+                    </div>
+                    <h3>Marketing Digital y Redes Sociales</h3>
+                    <p class="professor">Profesor: Dra. Ana Fernández</p>
+                    <p class="description">Estrategias de marketing digital, SEO, content marketing y social media management.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 10 semanas</span>
+                        <span class="students">👥 75 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">3 créditos</span>
+                        <span class="schedule">Lunes, Miércoles y Viernes 11:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="negocios">
+                    <div class="course-header">
+                        <span class="category-badge">Negocios</span>
+                        <span class="level-badge">Avanzado</span>
+                    </div>
+                    <h3>Análisis Financiero Corporativo</h3>
+                    <p class="professor">Profesor: MBA. Fernando Rodríguez</p>
+                    <p class="description">Análisis de estados financieros, valoración de empresas y decisiones de inversión.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 12 semanas</span>
+                        <span class="students">👥 35 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Martes y Jueves 17:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <!-- Cursos de Salud -->
+                <div class="course-card" data-category="salud">
+                    <div class="course-header">
+                        <span class="category-badge">Salud</span>
+                        <span class="level-badge">Intermedio</span>
+                    </div>
+                    <h3>Biología Molecular y Genética</h3>
+                    <p class="professor">Profesor: Dr. Miguel Ríos</p>
+                    <p class="description">Estructura del ADN, tecnología genética y aplicaciones en medicina moderna.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 13 semanas</span>
+                        <span class="students">👥 40 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Lunes, Miércoles y Viernes 09:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="salud">
+                    <div class="course-header">
+                        <span class="category-badge">Salud</span>
+                        <span class="level-badge">Básico</span>
+                    </div>
+                    <h3>Primeros Auxilios y RCP</h3>
+                    <p class="professor">Profesor: Lic. Patricia Gómez</p>
+                    <p class="description">Técnicas esenciales de primeros auxilios y reanimación cardiopulmonar.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 8 semanas</span>
+                        <span class="students">👥 80 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">2 créditos</span>
+                        <span class="schedule">Sábados 10:00 a 13:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="salud">
+                    <div class="course-header">
+                        <span class="category-badge">Salud</span>
+                        <span class="level-badge">Avanzado</span>
+                    </div>
+                    <h3>Enfermería Clínica Avanzada</h3>
+                    <p class="professor">Profesor: Dra. Elena Torres</p>
+                    <p class="description">Cuidados clínicos especializados, protocolos y manejo de pacientes críticos.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 14 semanas</span>
+                        <span class="students">👥 25 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Martes y Jueves 14:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <!-- Cursos de Derecho -->
+                <div class="course-card" data-category="derecho">
+                    <div class="course-header">
+                        <span class="category-badge">Derecho</span>
+                        <span class="level-badge">Intermedio</span>
+                    </div>
+                    <h3>Derecho Constitucional</h3>
+                    <p class="professor">Profesor: Dr. Andrés Iglesias</p>
+                    <p class="description">Análisis de constituciones, derechos fundamentales y sistemas de gobierno.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 12 semanas</span>
+                        <span class="students">👥 55 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Lunes y Viernes 13:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="derecho">
+                    <div class="course-header">
+                        <span class="category-badge">Derecho</span>
+                        <span class="level-badge">Básico</span>
+                    </div>
+                    <h3>Derecho Penal General</h3>
+                    <p class="professor">Profesor: Lic. Raúl Vargas</p>
+                    <p class="description">Introducción a principios penales, delitos y responsabilidad criminal.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 11 semanas</span>
+                        <span class="students">👥 65 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">3 créditos</span>
+                        <span class="schedule">Miércoles y Viernes 16:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+
+                <div class="course-card" data-category="derecho">
+                    <div class="course-header">
+                        <span class="category-badge">Derecho</span>
+                        <span class="level-badge">Avanzado</span>
+                    </div>
+                    <h3>Derecho Internacional Público</h3>
+                    <p class="professor">Profesor: Dra. Gabriela Núñez</p>
+                    <p class="description">Derecho internacional, tratados, organismos internacionales y relaciones entre estados.</p>
+                    <div class="course-info">
+                        <span class="duration">⏱️ 13 semanas</span>
+                        <span class="students">👥 30 estudiantes</span>
+                    </div>
+                    <div class="course-meta">
+                        <span class="credits">4 créditos</span>
+                        <span class="schedule">Martes y Jueves 15:00</span>
+                    </div>
+                    <button class="enroll-btn">Inscribirse</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Universidad Nacional. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Privacidad</a>
+                <a href="#">Términos</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
